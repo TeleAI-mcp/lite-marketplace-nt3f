@@ -1,2 +1,3 @@
-# lite-marketplace-nt3f
-Automated issue comment bot repository
+# Lite Marketplace Nt3F
+
+Automated issue comment bot repository.
